@@ -1,6 +1,6 @@
-# Expo Liquid Glass Skill
+# Agent Skills
 
-An agent skill for building Liquid Glass interfaces in Expo React Native apps. Covers runtime-guarded glass surfaces, native tab bars, SwiftUI integration, and Apple HIG-aligned design patterns.
+Agent skills for Expo Liquid Glass UI implementation and UI/UX design audits. Skills are specialized knowledge modules that AI coding agents load on-demand to build native-feeling glass interfaces and run structured design reviews.
 
 Skills follow the [Agent Skills](https://agentskills.io/) format.
 
@@ -10,29 +10,22 @@ Skills follow the [Agent Skills](https://agentskills.io/) format.
 
 Design and implement Liquid Glass UI in Expo React Native. Covers four implementation paths with runtime guards, fallbacks, and accessibility checks.
 
-**Use when:**
-- Adding glass/frosted/translucent effects to an Expo app
-- Building iOS 26-style Liquid Glass tab bars or toolbars
-- Using `expo-glass-effect`, `@expo/ui` SwiftUI integration, or `@callstack/liquid-glass`
-- Needing HIG-aligned design guidance for glass surfaces
+**Use when:** Adding glass/frosted/translucent effects, building iOS 26-style tab bars, integrating SwiftUI glass modifiers, or needing Apple HIG guidance for glass surfaces.
 
-**Implementation paths:**
-- `expo-glass-effect` - UIKit-backed glass for most RN screens (default)
-- `@expo/ui` SwiftUI - Native SwiftUI glass modifiers and coordinated transitions
-- `expo-router/unstable-native-tabs` - System Liquid Glass tab bars
-- `@callstack/liquid-glass` - Third-party alternative for non-Expo RN
+**Categories covered:** `expo-glass-effect`, `@expo/ui` SwiftUI, `expo-router` native tabs, `@callstack/liquid-glass`, runtime guards, SDK migration, accessibility
 
-**What it covers:**
-- Runtime availability guards with graceful fallbacks (BlurView, plain View)
-- SDK 54 vs 55 migration for native tabs API
-- Apple design rules: hierarchy, grouping, contrast, motion
-- Accessibility: Reduce Transparency, legibility, touch targets
-- Common failure modes and fixes
+### design-audit
+
+UI/UX design audit with Steve Jobs and Jony Ive design philosophy. Structured protocol for auditing visual hierarchy, spacing, typography, color, motion, and 10 more dimensions across every screen.
+
+**Use when:** Auditing app design, improving visual hierarchy, simplifying the interface, applying Apple design principles, polishing UI, or refactoring visual design.
+
+**Categories covered:** 15 audit dimensions, phased implementation plans, kill-or-elevate filtering, scope discipline, design rules, post-implementation protocol
 
 ## Installation
 
 ```bash
-npx skills add devanshuDesai/expo-liquid-glass
+npx skills add devanshuDesai/agent-skills
 ```
 
 ## Usage
@@ -44,10 +37,13 @@ Skills are automatically available once installed. The agent will use them when 
 Add a floating glass toolbar to the home screen
 ```
 ```
+Audit the design of my app
+```
+```
+Make the checkout screen look better
+```
+```
 Set up native Liquid Glass tab bars with expo-router
-```
-```
-Create a glass chip component with proper fallbacks
 ```
 
 ## Skill Structure
@@ -55,12 +51,22 @@ Create a glass chip component with proper fallbacks
 ```
 skills/
   expo-liquid-glass/
-    SKILL.md                                    # Main skill instructions
+    SKILL.md                          # Liquid Glass implementation guide
+    metadata.json                     # Skill metadata
     references/
-      apple-liquid-glass-design.md              # Apple design guidance
-      callstack-liquid-glass.md                 # @callstack/liquid-glass setup
-      expo-ui-swiftui.md                        # @expo/ui SwiftUI integration
-      native-tabs.md                            # Native tab bar reference
+      apple-liquid-glass-design.md    # Apple HIG design guidance
+      callstack-liquid-glass.md       # @callstack/liquid-glass setup
+      expo-ui-swiftui.md              # @expo/ui SwiftUI integration
+      native-tabs.md                  # Native tab bar reference
+  design-audit/
+    SKILL.md                          # Design audit protocol
+    metadata.json                     # Skill metadata
+    references/
+      audit-dimensions.md             # 15 audit dimensions with scoring
+      design-rules.md                 # 8 design rules expanded
+      scope-discipline.md             # Touch/don't-touch boundaries
+      jobs-filter.md                  # Kill-or-elevate checklist
+      post-implementation.md          # Post-phase update protocol
 ```
 
 ## License
